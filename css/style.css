@@ -1,0 +1,601 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --primary-color:#FFD2A4;
+  --white-color:#FFFFFF;
+  --black-color:#161722;
+}
+html{
+  font-size: 62.5%;
+}
+body{
+  font-family: "Roboto Condensed", sans-serif;
+}
+body::selection{
+  background: aqua;
+  color: #000;
+}
+.container{
+  max-width: 1280px;
+}
+
+/* ========Header area ============*/
+header {
+  padding: 10px;
+  background: #0D0D0D;
+}
+.navbar .collapse  ul li a{
+  color: var(--white-color);
+  font-size: 16px;
+  text-transform: uppercase;
+}
+.navbar .collapse  ul li a:hover{
+  color: aqua;
+ text-decoration: underline;
+}
+header .navbar-collapse .nav-btn{
+  background: var(--primary-color);
+  border-radius: 12px;
+  padding: 20px 48px;
+  color: #1C1D28;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+header .navbar-collapse .nav-btn:hover{
+  background-color: var(--black-color);
+  color: var(--white-color);
+  box-shadow:  0 0 5px var(--white-color);
+}
+/* ========Header area ============*/
+/* ========banner area ============*/
+
+#banner{
+  background-image: url(../imgese/benner.jpg) ;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+#banner .banner-text-area{
+  padding:128px 0 ;
+}
+#banner .banner-text-area h5{
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--white-color);
+}
+#banner .banner-text-area h1{
+  margin-top: 16px;
+ max-width: 592px;
+  font-size: 55px;
+  font-weight: bold;
+  line-height: 82px;
+  color: var(--white-color);
+  text-transform: uppercase;
+}
+#banner .banner-text-area .benner-btn{
+  background: var(--primary-color);
+  border-radius: 12px;
+  padding: 20px 48px;
+  color: #1C1D28;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 32px;
+}
+#banner .banner-text-area .benner-btn:hover{
+  background: black;
+  color: white;
+  box-shadow: 0 0 10px white;
+}
+
+#banner .banner-text-area p{
+font-size: 16px;
+line-height: 24px;
+font-weight: 400;
+color: var(--white-color);
+margin-left: 30px;
+max-width: 308px;
+margin-top: 64px;
+position: relative;
+}
+#banner .banner-text-area p::before{
+  content: '';
+    width: 18px;
+   background: var(--primary-color);
+   height: 2px;
+  position: absolute;
+  top: 10px;
+  left: -30px;
+}
+/** ========banner area ============*/
+
+.heading-item {
+  text-align: center;
+}
+.heading-item h6{
+  font-size: 16px;
+  text-transform: uppercase;
+  font-weight: 400;
+  }
+  .heading-item h2{
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 64px;
+    margin: 0 auto;
+    text-transform: uppercase;
+    margin-top: 16px;
+    color: var(--black-color)
+  }
+/** ========relevant area start============*/
+
+#relevant .relevant-area{
+  margin-top: 128px;
+}
+
+ 
+#relevant .item{
+  margin-top: 48px;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: auto auto auto;
+}
+#relevant .item .item-box {
+  max-width:  411px;
+  padding: 48px;
+  background: #FFF5EB;
+  border-bottom: 10px solid var(--primary-color);
+  box-shadow:  0 0  5px black;
+
+}
+#relevant .item .item-box  h3{
+  font-weight: bold;
+  color: var(--black-color);
+  text-transform: uppercase;
+  font-size: 32px ;
+  line-height: 44px;
+  margin-top: 24px;
+}
+#relevant .item .item-box p{
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+}
+/** ========relevant area end ============*/
+
+/* * ========compassion area start ============*/
+
+#compassion .compassion-area{
+  padding: 128px;
+}
+
+.compassion-area .heading-item p{
+  font-size: 16px;
+  margin: 0 auto;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--black-color);
+  max-width: 846px;
+  text-align: center;
+  margin-top: 32px;
+}
+
+.compassion-area .heading-item .btn-cmp{
+  background: var(--primary-color);
+  margin-top: 56px;
+  margin-bottom: 48px;
+  color: var(--black-color);
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  border: 1px solid var(--black-color);
+}
+.compassion-area .heading-item .btn-cmp:hover{
+  background: var(--black-color);
+  box-shadow: 0  0 5px gold;
+  color: white;
+}
+
+.compassion-area .img-area{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+.img-area img:nth-child(1){
+width: 290px;
+height: 100%;
+margin-top: -64px;
+}
+
+ .img-area img:nth-child(3){
+  width: 290px;
+  height: 100%;
+  margin-top: -64px;
+}
+.compassion-area .secend-item{
+text-align: center;
+margin-top: 64px;
+}
+.compassion-area .secend-item h5{
+text-transform: uppercase;
+font-size: 16px ;
+font-weight: 400;
+}
+.compassion-area .secend-item h3{
+  text-transform: uppercase;
+  color: var(--black-color);
+  font-size: 32px;
+  line-height: 44px ;
+  font-weight: bold;
+  margin-top: 16px;
+}
+.compassion-area .secend-item p{
+  font-size: 16px;
+  margin: 0 auto;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--black-color);
+  max-width: 512px;
+  text-align: center;
+  margin-top: 16px;
+}
+.compassion-area .secend-item  .btn-primary{
+  background-color: var(--white-color);
+  box-shadow: 0 0 5px var(--black-color);
+  font-weight: 500;
+  line-height: 16px;
+  font-size: 14px;
+  color: var(--black-color);
+  margin-top: 16px;
+  padding: 10px 20px;
+}
+.compassion-area .secend-item  .btn-primary:hover{
+  background: var(--black-color);
+  color: var(--white-color);
+}
+/* * ========compassion area end  ============*/
+/* * ========church area star ============*/
+
+#church {
+  background: white;
+  padding: 128px 0;
+}
+
+#church .church-area h2{
+ margin-top: 20px;
+  max-width: 554px;
+}
+ .church-area .img-area{
+  margin-top: 64px;
+  display: flex;
+  gap: 24px;
+ }
+
+ .img-area .img-box {
+  width: 302px;
+  height: 386px;
+  padding: 32px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: end;
+  flex-direction: column;
+  overflow: hidden;
+ }
+ 
+ .church-area .img-area .img-box h4{
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+  max-width: 238px;
+ }
+ .church-area .img-area .img-box p{
+  font-weight: 500;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.74);
+  margin-bottom: -99px;
+ }
+ .church-area .img-area .img-box:hover p{
+  margin-bottom: 0;
+  transition: 0.4s ease-in-out;
+ }
+ .church-area .img-area .img-box:nth-child(1) {
+  background-image: url(../imgese/fashion-man-love-people-5875438.png);
+ }
+ .church-area .img-area .img-box:nth-child(2) {
+  background-image: url(../imgese/a-statue-holding-a-holy-book-5613134.png);
+
+ }
+
+ .church-area .img-area .img-box:nth-child(3) {
+  background-image: url(../imgese/man-people-woman-connection-6276711.png);
+ }
+
+ .church-area .img-area .img-box:nth-child(4) {
+  background-image: url(../imgese/woman-in-blue-tank-top-and-man-in-red-shirt-painting-3795022.png);
+ }
+
+/* * ========church area end ============*/
+
+/* * ========something area start ============*/
+
+#something{
+  padding: 167px 0;
+}
+ #something .heading-item h2{
+  max-width: 555px;
+}
+
+  .something-area .text-area{
+    background: white;
+    display: flex;
+    margin-top: 64px;
+    align-items: center;
+    /* border: 1px solid rgba(168, 168, 168, 0.575); */
+    border-radius: 10px;
+  }
+  .something-area .text-area .left{
+    padding: 61px 80px;
+  }
+  .something-area .text-area .left a{
+    color: #A54E2B;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .something-area .text-area .left h4{
+    color: var(--black-color);
+    margin: 16px 0;
+    font-weight: bold;
+  }
+  .something-area .text-area .left p{
+    color: var(--black-color);
+    line-height: 16px;
+    font-size: 14px;
+  }
+
+  
+.time{
+  display: flex;
+  gap: 10px;
+  margin-top: 32px;
+}
+.time .date p{
+max-width: 137px;
+}
+.time  .icon{
+  width: 20px;
+  height: 20px;
+}
+
+.something-area .text-area .left .btn-register{
+  background: var(--black-color);
+  text-transform: uppercase;
+  color: var(--primary-color);
+  font-weight: 400;
+  border-radius: 10px;
+  font-size: 16px;
+  padding: 10px 30px ;
+  margin-top: 32px;
+}
+.something-area .text-area .left .btn-register:hover{
+ background: white;
+ color: #000;
+ box-shadow: 0 0 10px black;
+}
+
+.something-area .text-area .right img{
+  border-radius: 10px;
+}
+
+/* * ========something area end ============*/
+
+/* * ========serve area start ============*/
+
+
+#serve{
+  height:736px;
+background-image: url(../imgese/Background.jpg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+
+#serve .taxt-serve-area{
+  padding: 72px 67px;
+width: 787px;
+height: 480px;
+background: #FFFFFF;
+border-radius: 10px;
+border-bottom: 8px solid saddlebrown;
+}
+#serve .taxt-serve-area h3{
+  max-width: 370px;
+  font-size: 48px;
+  text-transform: uppercase;
+  font-weight: bold;
+  line-height: 64px;
+}
+#serve .taxt-serve-area p{
+  max-width: 302px;
+  color: var(--black-color);
+  font-size: 16px ;
+  line-height: 24px;
+  margin: 16px 0;
+}
+#serve .taxt-serve-area .btn-visit{
+background: #FFD2A4;
+color: black;
+font-weight: bold;
+font-size: 16px;
+border-radius: 10px;
+box-shadow: 0 0 5px black;
+padding: 10px 25px;
+}
+#serve .taxt-serve-area .btn-visit:hover{
+  background: #000;
+  box-shadow: 0 0 5px red;
+  color: white;
+}
+/* * ========serve area end ============*/
+/* * ========innovate area start ============*/
+
+#innovate .innovate-area{
+  padding: 128px 0;
+}
+
+
+  .innovate-area .heading-item h2{
+    max-width: 694px;
+  }
+  .box-item {
+    margin-top: 64px;
+    display: grid;
+    gap: 24px;
+    grid-template-columns: auto auto auto auto ;
+  }
+  .box-item .text-box{
+    background: var(--white-color);
+    padding: 48px 32px;
+    border-radius: 5px;
+    border: 1px solid #FFD2A4;
+    box-shadow: 0 0 5px black;
+    transition: 0.5s;
+  }
+  .box-item .text-box:hover{
+    border-bottom: 10px solid #a54e2bc5;
+  }
+  .box-item .text-box a{
+    text-decoration: none;
+    color: #A54E2B;
+    font-size: 12px ;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  .box-item .text-box h4{
+    font-size: 24px ;
+    font-weight: bold;
+    color: #000;
+    margin-top: 16px;
+  }
+  .box-item .text-box p{
+    font-size: 16px ;
+    color: var(--black-color);
+    font-weight: 400;
+    max-width: 238px;
+    margin-top: 16px;
+  }
+ 
+  .box-item .text-box .text-name h6{
+    margin-top: 48px;
+    font-size: 18px;
+    font-weight: 500;
+  }
+ .box-item .text-box .text-name p{
+  font-size: 16px;
+  font-weight: 400;
+ }
+/* * ========innovate area end ============*/
+/* * ========footer area start ============*/
+
+footer{
+  padding: 64px 0;
+  width: 100%;
+  background: #1C1D28;
+}
+
+.main-area{
+display:grid;
+grid-template-columns: auto auto auto auto;
+
+}
+
+.main-area .left h6{
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--white-color);
+  margin-top: 16px;
+}
+.main-area .left a{
+  font-size: 12px;
+  text-decoration: none;
+  color: var(--white-color);
+}
+
+.main-area .Quicklinks h4{
+ font-size: 16px ;
+ font-weight: 700;
+ line-height: 24px;
+ color: var(--white-color);
+ margin-left: 30px;
+}
+.main-area .Quicklinks ul li{
+  list-style: none;
+
+}
+.main-area .Quicklinks ul li a{
+  font-size: 12px ;
+  font-weight: 400;
+  color: white;
+  text-decoration: none;
+}
+
+.main-area .Connect h4{
+ color: white;
+ font-size: 16px;
+ font-weight: bold;
+}
+.main-area .Connect i{
+  color: var(--primary-color);
+  margin-left: 10px;
+}
+
+
+.main-area .Subscribe h3{
+  font-size: 32px ;
+  line-height: 44px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: var(--white-color);
+  max-width: 455px;
+}
+.main-area .Subscribe .sub{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 512px;
+  border: 1px solid var(--white-color);
+  border-radius: 10px;
+}
+.main-area .Subscribe .sub input{
+ font-size: 16px;
+ line-height: 24px;
+ margin-left: 20px;
+ background: #1C1D28;
+border: none;
+color: var(--white-color);
+outline: none;
+width: 100%;
+}
+
+.main-area .Subscribe .sub .btn-sub{
+  background: #FFD2A4;
+  padding: 20px 64px;
+}
+/* .main-area .Subscribe .sub .btn-sub:hover{
+  background: #1C1D28;
+  box-shadow:  0 0 5px white;
+  color: white;
+} */
+/* * ========footer area end ============*/
+
+
+
+
